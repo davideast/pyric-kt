@@ -1,19 +1,19 @@
 Pyric public static Maven repository root. Artifacts live under dev/pyric/.
 
 Repository URL: https://davideast.github.io/pyric-kt/maven
-Latest published version: 0.1.0-alpha.41
+Latest published version: 0.1.0-alpha.42
 
 Gradle configuration:
   maven { url = uri("https://davideast.github.io/pyric-kt/maven") }
 
 Published coordinates:
-  - dev.pyric:pyric-android:0.1.0-alpha.41 (Android AAR)
-  - dev.pyric:pyric-debug-compose:0.1.0-alpha.41 (Android AAR)
-  - dev.pyric:pyric-kt:0.1.0-alpha.41 (Pure-JVM JAR)
-  - dev.pyric:pyric-gms-tasks-stub:0.1.0-alpha.41 (Pure-JVM stub JAR for pyric-kt only)
+  - dev.pyric:pyric-android:0.1.0-alpha.42 (Android AAR)
+  - dev.pyric:pyric-debug-compose:0.1.0-alpha.42 (Android AAR)
+  - dev.pyric:pyric-kt:0.1.0-alpha.42 (Pure-JVM JAR)
+  - dev.pyric:pyric-gms-tasks-stub:0.1.0-alpha.42 (Pure-JVM stub JAR for pyric-kt only)
 
 Provenance:
   - Source repository: https://github.com/davideast/pyric
   - Source path: packages/kt-client
-  - Source ref: v0.1.0-alpha.41
-  - Source commit: 6a3082cba9b4 (6a3082cba9b4937382ef042b1714381bda028cb1)
+  - Source ref: v0.1.0-alpha.42
+  - Source commit: 44b56a6446d0 (44b56a6446d0b146aeb9d78235b53efbe6c008ed)

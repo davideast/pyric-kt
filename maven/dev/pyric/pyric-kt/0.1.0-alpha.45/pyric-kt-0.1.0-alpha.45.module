@@ -1,0 +1,117 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.pyric",
+    "module": "pyric-kt",
+    "version": "0.1.0-alpha.45",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "dev.pyric",
+          "module": "pyric-gms-tasks-stub",
+          "version": {
+            "requires": "0.1.0-alpha.45"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pyric-kt-0.1.0-alpha.45.jar",
+          "url": "pyric-kt-0.1.0-alpha.45.jar",
+          "size": 1727608,
+          "sha512": "76c92ec6b8199f3130fd92483c6951c640517ba9b42d6c612e1aea3438c9f1c648789952ff0181e5a5ae50649b786e19825b38805eb2636ba093b2e550f161fd",
+          "sha256": "4659940fdc3a9ecd5cb0d6f47763b6fa5bb4c84f4c0fe7f64fce3f334b86c9e9",
+          "sha1": "d2eab7ad8e7a39a0247781b2939ddf5ff8bc6ecf",
+          "md5": "e3fa9dae286d5886f499f6617aa664c0"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "dev.pyric",
+          "module": "pyric-gms-tasks-stub",
+          "version": {
+            "requires": "0.1.0-alpha.45"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pyric-kt-0.1.0-alpha.45.jar",
+          "url": "pyric-kt-0.1.0-alpha.45.jar",
+          "size": 1727608,
+          "sha512": "76c92ec6b8199f3130fd92483c6951c640517ba9b42d6c612e1aea3438c9f1c648789952ff0181e5a5ae50649b786e19825b38805eb2636ba093b2e550f161fd",
+          "sha256": "4659940fdc3a9ecd5cb0d6f47763b6fa5bb4c84f4c0fe7f64fce3f334b86c9e9",
+          "sha1": "d2eab7ad8e7a39a0247781b2939ddf5ff8bc6ecf",
+          "md5": "e3fa9dae286d5886f499f6617aa664c0"
+        }
+      ]
+    }
+  ]
+}

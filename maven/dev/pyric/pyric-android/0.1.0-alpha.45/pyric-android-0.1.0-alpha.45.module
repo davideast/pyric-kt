@@ -1,0 +1,139 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.pyric",
+    "module": "pyric-android",
+    "version": "0.1.0-alpha.45",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-basement",
+          "version": {
+            "requires": "18.4.0"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-tasks",
+          "version": {
+            "requires": "18.2.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-play-services",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pyric-android-0.1.0-alpha.45.aar",
+          "url": "pyric-android-0.1.0-alpha.45.aar",
+          "size": 1617919,
+          "sha512": "73e91423a27bd15cf4d579de799c2edd67f0650558fa4a10ee218b5a4aedcbc8d37704d83cd2aad9204cd8d9d977be6a89d92956f2ab60067fc66cd55e4b1f18",
+          "sha256": "2b66b3422bae2fe0210795019aa37a64bb852f795db9c95fccb1fc40b9142b2e",
+          "sha1": "ea43b039495be5cd54549d65a46b9ef683e6d1c6",
+          "md5": "1c6c03abd7ecac5e67f4505302c3f487"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-basement",
+          "version": {
+            "requires": "18.4.0"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-tasks",
+          "version": {
+            "requires": "18.2.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-play-services",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pyric-android-0.1.0-alpha.45.aar",
+          "url": "pyric-android-0.1.0-alpha.45.aar",
+          "size": 1617919,
+          "sha512": "73e91423a27bd15cf4d579de799c2edd67f0650558fa4a10ee218b5a4aedcbc8d37704d83cd2aad9204cd8d9d977be6a89d92956f2ab60067fc66cd55e4b1f18",
+          "sha256": "2b66b3422bae2fe0210795019aa37a64bb852f795db9c95fccb1fc40b9142b2e",
+          "sha1": "ea43b039495be5cd54549d65a46b9ef683e6d1c6",
+          "md5": "1c6c03abd7ecac5e67f4505302c3f487"
+        }
+      ]
+    }
+  ]
+}

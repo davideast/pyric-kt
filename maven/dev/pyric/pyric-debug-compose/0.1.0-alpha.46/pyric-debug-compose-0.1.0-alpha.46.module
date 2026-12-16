@@ -1,0 +1,131 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.pyric",
+    "module": "pyric-debug-compose",
+    "version": "0.1.0-alpha.46",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "dev.pyric",
+          "module": "pyric-android",
+          "version": {
+            "requires": "0.1.0-alpha.46"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pyric-debug-compose-0.1.0-alpha.46.aar",
+          "url": "pyric-debug-compose-0.1.0-alpha.46.aar",
+          "size": 442392,
+          "sha512": "4f0557fe8e63811563f263ae347ab7ef691c0b9551aadf8e22c1dcb746fda32f54ea935c914766d3659843f7b7b39047e37de1e6973d17effe74da49137af6cc",
+          "sha256": "f0f61ed0f5ecba42455a90b7be9ccf02194477be137b3d07f58bcb243c5b6026",
+          "sha1": "09a9b79f3ac5441bdfa103cc7c3d7c75a09f87f4",
+          "md5": "88ccd02ceff514335d89adf1e8bf6b90"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2024.12.01"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "androidx.compose.runtime",
+          "module": "runtime"
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "androidx.compose.material3",
+          "module": "material3"
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "dev.pyric",
+          "module": "pyric-android",
+          "version": {
+            "requires": "0.1.0-alpha.46"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pyric-debug-compose-0.1.0-alpha.46.aar",
+          "url": "pyric-debug-compose-0.1.0-alpha.46.aar",
+          "size": 442392,
+          "sha512": "4f0557fe8e63811563f263ae347ab7ef691c0b9551aadf8e22c1dcb746fda32f54ea935c914766d3659843f7b7b39047e37de1e6973d17effe74da49137af6cc",
+          "sha256": "f0f61ed0f5ecba42455a90b7be9ccf02194477be137b3d07f58bcb243c5b6026",
+          "sha1": "09a9b79f3ac5441bdfa103cc7c3d7c75a09f87f4",
+          "md5": "88ccd02ceff514335d89adf1e8bf6b90"
+        }
+      ]
+    }
+  ]
+}

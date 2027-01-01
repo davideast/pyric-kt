@@ -1,0 +1,89 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.pyric",
+    "module": "pyric-gms-tasks-stub",
+    "version": "0.1.0-alpha.50",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pyric-gms-tasks-stub-0.1.0-alpha.50.jar",
+          "url": "pyric-gms-tasks-stub-0.1.0-alpha.50.jar",
+          "size": 27610,
+          "sha512": "17d4c66f25c6cdf96bfa7e89d919ebd0150329b0cc322210d260524f79db90af18a5b66040228f0b7ef788af879da870ab7526253a7ff99847257b3b05e76199",
+          "sha256": "7424be3d6bcf83e6063616e85bd47c971fa5f6bfe939657f16e9ac40c2fd2807",
+          "sha1": "d50259552e8d30b0b87d64776a28cd2ac7b74ebc",
+          "md5": "f2930fc61b3cd6cd4dd4de1c2fea3c83"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pyric-gms-tasks-stub-0.1.0-alpha.50.jar",
+          "url": "pyric-gms-tasks-stub-0.1.0-alpha.50.jar",
+          "size": 27610,
+          "sha512": "17d4c66f25c6cdf96bfa7e89d919ebd0150329b0cc322210d260524f79db90af18a5b66040228f0b7ef788af879da870ab7526253a7ff99847257b3b05e76199",
+          "sha256": "7424be3d6bcf83e6063616e85bd47c971fa5f6bfe939657f16e9ac40c2fd2807",
+          "sha1": "d50259552e8d30b0b87d64776a28cd2ac7b74ebc",
+          "md5": "f2930fc61b3cd6cd4dd4de1c2fea3c83"
+        }
+      ]
+    }
+  ]
+}
